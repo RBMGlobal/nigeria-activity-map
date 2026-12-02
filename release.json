@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T19:27:29.126755Z",
+  "generated_at": "2026-12-02T09:11:25.230770Z",
   "mode": "source-refresh",
   "coverage": {
     "ucdp": {
-      "min_event_date": "2024-11-01",
+      "min_event_date": "2024-12-01",
       "max_event_date": "2026-10-31",
-      "events": 2385,
+      "events": 2328,
       "source_versions": "annual 26.1; candidate: 26.0.1, 26.0.2, 26.0.3, 26.0.4, 26.0.5, 26.0.6, 26.0.7, 26.0.8, 26.0.9, 26.0.10"
     },
     "gdelt": {
       "input_from": "2026-10-24",
-      "input_through": "2026-11-28",
-      "input_days": 36,
+      "input_through": "2026-12-01",
+      "input_days": 39,
       "min_event_date": "2026-10-24",
-      "max_event_date": "2026-11-28",
-      "events": 1824
+      "max_event_date": "2026-12-01",
+      "events": 1961
     },
     "reliefweb": {
-      "from": "2026-09-01",
-      "to": "2026-11-29",
-      "fetched_at": "2026-11-29T19:27:49.492323+00:00",
-      "latest_publication": "2026-11-27",
+      "from": "2026-09-04",
+      "to": "2026-12-02",
+      "fetched_at": "2026-12-02T09:11:49.555183+00:00",
+      "latest_publication": "2026-12-01",
       "count": 237,
       "refresh": "checked"
     },
     "heat": {
       "from": "2026-10-24",
-      "to": "2026-11-28"
+      "to": "2026-12-01"
     }
   },
   "warnings": [],
   "files": {
     "index.html": {
-      "sha256": "e7e5d63dc58d5d1f5541b93b631e8d987b1ea129858b504a626527688ef86b0e",
-      "bytes": 1390753
+      "sha256": "db49ed52c5d3bc8cde1d1b4cebcc800876713ecd34cad0e44ef3e0be57decaf6",
+      "bytes": 1414320
     },
     "lastweek.png": {
-      "sha256": "14b9100b558a0a33786b4394b2c30920ed11234d795c2b2c94f2ee5f5a49d30e",
-      "bytes": 3949921
+      "sha256": "1a630e1dbd7bc2b5567e65a7e4cd28a56c00f6eb8184f0b5b7796b5be7229e6c",
+      "bytes": 3938683
     },
     "sentiment-gdelt.json": {
-      "sha256": "43746ed007f2bba40f409d76c8661925766a81d8ddfa9ad0141007fc74d7a4a9",
-      "bytes": 12336
+      "sha256": "e77af0d7657384cfaf25c8486f5ea132ac3b858e4a5d1c31a0ff3bdcf2147c2b",
+      "bytes": 12659
     }
   }
 }
