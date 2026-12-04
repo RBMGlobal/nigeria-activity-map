@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T08:45:22.700591Z",
+  "generated_at": "2026-12-04T19:48:45.673203Z",
   "mode": "source-refresh",
   "coverage": {
     "ucdp": {
@@ -20,9 +20,9 @@
     "reliefweb": {
       "from": "2026-09-06",
       "to": "2026-12-04",
-      "fetched_at": "2026-12-04T08:45:58.270435+00:00",
-      "latest_publication": "2026-12-03",
-      "count": 242,
+      "fetched_at": "2026-12-04T19:49:05.996736+00:00",
+      "latest_publication": "2026-12-04",
+      "count": 247,
       "refresh": "checked"
     },
     "heat": {
@@ -33,8 +33,8 @@
   "warnings": [],
   "files": {
     "index.html": {
-      "sha256": "a0fb437df0c666861b67d9912967a1d9e300f93c4dc03d661e9b962bc22d54a6",
-      "bytes": 1441164
+      "sha256": "461c428f63d3ad21071fdcf66df93a049cba23f3c7f11e26c4ffc3a4fc1f33d9",
+      "bytes": 1443394
     },
     "lastweek.png": {
       "sha256": "bd3a8defcf33573dbb8d807a9e1ae9376bde68c1a5f7464192d82aa538d77228",
