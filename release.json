@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T13:37:54.259153Z",
+  "generated_at": "2026-12-04T08:45:22.700591Z",
   "mode": "source-refresh",
   "coverage": {
     "ucdp": {
@@ -11,38 +11,38 @@
     },
     "gdelt": {
       "input_from": "2026-10-24",
-      "input_through": "2026-12-02",
-      "input_days": 40,
+      "input_through": "2026-12-03",
+      "input_days": 41,
       "min_event_date": "2026-10-24",
-      "max_event_date": "2026-12-02",
-      "events": 2002
+      "max_event_date": "2026-12-03",
+      "events": 2046
     },
     "reliefweb": {
-      "from": "2026-09-05",
-      "to": "2026-12-03",
-      "fetched_at": "2026-12-03T13:38:11.678097+00:00",
+      "from": "2026-09-06",
+      "to": "2026-12-04",
+      "fetched_at": "2026-12-04T08:45:58.270435+00:00",
       "latest_publication": "2026-12-03",
       "count": 242,
       "refresh": "checked"
     },
     "heat": {
       "from": "2026-10-24",
-      "to": "2026-12-02"
+      "to": "2026-12-03"
     }
   },
   "warnings": [],
   "files": {
     "index.html": {
-      "sha256": "3f386cee4064acf5ec3c3563e62efc578a97c845025fb41dd2e05ab661227709",
-      "bytes": 1428577
+      "sha256": "a0fb437df0c666861b67d9912967a1d9e300f93c4dc03d661e9b962bc22d54a6",
+      "bytes": 1441164
     },
     "lastweek.png": {
-      "sha256": "e9a9ee2f4e0cba2840b7fd1f9c32c225fe864126711d39b9d41d13a6b12a513b",
-      "bytes": 3940893
+      "sha256": "bd3a8defcf33573dbb8d807a9e1ae9376bde68c1a5f7464192d82aa538d77228",
+      "bytes": 3935036
     },
     "sentiment-gdelt.json": {
-      "sha256": "9afb0b6dbc731d69811e9809db64f8fb88447fdc493e0b8f1a996ce4535f118d",
-      "bytes": 12797
+      "sha256": "dab5e2477c835c8d6d8000dcb4b0bdc3c8736ffe382f4f2bd28e6918a6054a3f",
+      "bytes": 12846
     }
   }
 }
