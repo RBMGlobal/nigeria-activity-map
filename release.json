@@ -1,48 +1,48 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:54:58.969429Z",
+  "generated_at": "2027-01-01T18:56:51.587524Z",
   "mode": "source-refresh",
   "coverage": {
     "ucdp": {
-      "min_event_date": "2024-12-01",
+      "min_event_date": "2025-01-01",
       "max_event_date": "2026-11-30",
-      "events": 2456,
+      "events": 2429,
       "source_versions": "annual 26.1; candidate: 26.0.1, 26.0.2, 26.0.3, 26.0.4, 26.0.5, 26.0.6, 26.0.7, 26.0.8, 26.0.9, 26.0.10, 26.0.11"
     },
     "gdelt": {
       "input_from": "2026-11-23",
-      "input_through": "2026-12-30",
-      "input_days": 38,
+      "input_through": "2026-12-31",
+      "input_days": 39,
       "min_event_date": "2026-11-23",
-      "max_event_date": "2026-12-30",
-      "events": 1803
+      "max_event_date": "2026-12-31",
+      "events": 1829
     },
     "reliefweb": {
-      "from": "2026-10-03",
-      "to": "2026-12-31",
-      "fetched_at": "2026-12-31T18:55:23.077600+00:00",
+      "from": "2026-10-04",
+      "to": "2027-01-01",
+      "fetched_at": "2027-01-01T18:57:11.783540+00:00",
       "latest_publication": "2026-12-31",
       "count": 259,
       "refresh": "checked"
     },
     "heat": {
       "from": "2026-11-23",
-      "to": "2026-12-30"
+      "to": "2026-12-31"
     }
   },
   "warnings": [],
   "files": {
     "index.html": {
-      "sha256": "7b72c1f541624dd0aed75b71edfb2fb155fea2e73b30a7acca59f1ffaf23a52e",
-      "bytes": 1420382
+      "sha256": "00105f121363b1ba9dd983695ee8c5fa54e790a73e019fa0535d293d77ba144b",
+      "bytes": 1419494
     },
     "lastweek.png": {
-      "sha256": "e9ef62c2556b6babab26f141ff01d63c50d17eab0cf973c9076ac169cdac3b95",
-      "bytes": 4060747
+      "sha256": "f563f937dad4d139bcb8f69d0bb167fb5ed190e456bf87a523937f8744254d94",
+      "bytes": 4062044
     },
     "sentiment-gdelt.json": {
-      "sha256": "0746323df565dc9a6033932d7dd20fdfb53b1bed3ebd6bdd4b87ba99af54314f",
-      "bytes": 11974
+      "sha256": "23e9b826dac40388be809525dac6bd2da5d58c465a05ac736354d5665551f2ff",
+      "bytes": 12156
     }
   }
 }
